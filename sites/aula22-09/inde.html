@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 22/09</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: bisque;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1> aula </h1>
+    <p id="p1"> Aula iniciada </p>
+    <img src="https://ufsb.edu.br/cfcam/images/phocagallery/galeria2/thumbs/phoca_thumb_l_image04_grd.png" alt="imagem al" id="im2">
+    <script >
+        let nome = "gabriel";
+        if (nome == "gabriel"){
+            console.log (`ola mundo `)
+        }
+        let paragrafo = document.getElementById ("p1")
+        alert (paragrafo);
+        paragrafo.innerText = "Aula dom altarando texto do paragrafo"
+        let imagem2 = document.getElementById ("im2");
+        imagem2.src = "https://picsum.photos/2000";
+
+        let paragrafo2 = document.querySelector("#p2")
+        paragrafo2.innerHTML = "<strong> paragrafo 2 </strong>"
+    </script>
+
+    <script src="script.js">  </script>
+</body>
+</html>

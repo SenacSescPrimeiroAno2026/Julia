@@ -1,0 +1,60 @@
+.cor {
+color: white;
+}
+
+.questionario {
+text-align: center;
+border-radius: 20px;
+margin: 30px;
+padding: 25px;
+}
+
+.questionario h2 {
+margin-bottom: 30px;
+}
+
+.questionario label {
+font-size: 18px;
+display: block;
+text-align: left;
+margin-top: 20px;
+}
+
+.questionario textarea {
+width: 100%;
+min-height: 120px;
+padding: 10px;
+margin-top: 5px;
+box-sizing: border-box;
+resize: vertical;
+}
+
+#radio {
+margin-top: 10px;
+text-align: left;
+}
+
+#radio div {
+margin: 10px 0;
+}
+
+#radio input {
+width: auto;
+margin-right: 8px;
+}
+
+#radio label {
+display: inline;
+margin: 0;
+font-size: 16px;
+}
+
+#button {
+background-color: blue;
+color: white;
+text-align: center;
+padding: 12px 20px;
+border-radius: 20px;
+border: none;
+margin-top: 25px;
+}

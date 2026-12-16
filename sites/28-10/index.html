@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Colorê | Um Mundo de Curiosidades</title>
+    <meta name="description" content="Explore curiosidades incríveis sobre ciência, natureza, tecnologia e espaço.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="topo">
+        <a href="#" class="logo" aria-label="Colorê - página inicial">
+            <span class="logo-icone">✿</span> colorê<span class="ponto">.</span>
+        </a>
+
+        <nav aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#explorar">Explorar</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <a href="#explorar" class="botao-topo">Descobrir ✨</a>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-texto">
+                <span class="etiqueta">✦ CURIOSIDADE É TUDO!</span>
+
+                <h1>O mundo é<br>
+                    <span class="texto-colorido">mais incrível</span><br>
+                    do que parece.
+                </h1>
+
+                <p>
+                    Pequenas descobertas, grandes ideias!
+                    Explore fatos surpreendentes e veja o mundo
+                    com outros olhos.
+                </p>
+
+                <a href="#explorar" class="botao-principal">
+                    Quero descobrir <span>↗</span>
+                </a>
+
+                <div class="mini-info">
+                    <span>🌱 Natureza</span>
+                    <span>🪐 Espaço</span>
+                    <span>🔬 Ciência</span>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Ilustração de um planeta colorido">
+                <div class="estrela estrela-1">✦</div>
+                <div class="estrela estrela-2">✧</div>
+                <div class="estrela estrela-3">✳</div>
+                <div class="orbita"></div>
+
+                <div class="planeta">
+                    <span class="planeta-mancha mancha-1"></span>
+                    <span class="planeta-mancha mancha-2"></span>
+                    <span class="planeta-mancha mancha-3"></span>
+                    <span class="planeta-rosto">◡</span>
+                </div>
+
+                <div class="adesivo adesivo-1">WOW!</div>
+                <div class="adesivo adesivo-2">100% curiosidade</div>
+            </div>
+        </section>
+
+        <section class="faixa">
+            <span>✳ APRENDA</span>
+            <span>✦ EXPLORE</span>
+            <span>✳ DESCUBRA</span>
+            <span>✦ IMAGINE</span>
+        </section>
+
+        <section class="explorar secao" id="explorar">
+            <div class="cabecalho-secao">
+                <div>
+                    <span class="etiqueta etiqueta-roxa">SEU PRÓXIMO DESCOBRIMENTO</span>
+                    <h2>O que vamos <span>explorar?</span></h2>
+                    <p>Escolha um universo ou pesquise algo que desperte sua curiosidade.</p>
+                </div>
+
+                <button id="botao-aleatorio" class="botao-aleatorio">
+                    🎲 Surpreenda-me!
+                </button>
+            </div>
+
+            <div class="pesquisa">
+                <span aria-hidden="true">⌕</span>
+                <input
+                    type="search"
+                    id="campo-pesquisa"
+                    placeholder="Ex.: abelhas, planetas, cérebro..."
+                    aria-label="Pesquisar curiosidades"
+                >
+                <button id="limpar-pesquisa" type="button" aria-label="Limpar pesquisa">✕</button>
+            </div>
+
+            <div class="categorias" aria-label="Filtrar por categoria">
+                <button class="categoria ativa" data-categoria="todos">🌈 Tudo</button>
+                <button class="categoria" data-categoria="ciencia">🔬 Ciência</button>
+                <button class="categoria" data-categoria="natureza">🌿 Natureza</button>
+                <button class="categoria" data-categoria="espaco">🪐 Espaço</button>
+                <button class="categoria" data-categoria="tecnologia">💡 Tecnologia</button>
+            </div>
+
+            <div class="grade-cartoes" id="grade-cartoes">
+                <!-- Os cartões são criados pelo JavaScript. -->
+            </div>
+
+            <p id="mensagem-vazia" class="mensagem-vazia" hidden>
+                Ops! Não encontramos essa curiosidade. Tente outra palavra. 🔎
+            </p>
+        </section>
+
+        <section class="destaque secao">
+            <div class="destaque-ilustracao" aria-hidden="true">
+                <span class="livro livro-1"></span>
+                <span class="livro livro-2"></span>
+                <span class="livro livro-3"></span>
+                <span class="lampada">💡</span>
+                <span class="brilho">✦</span>
+            </div>
+
+            <div class="destaque-texto">
+                <span class="etiqueta">UM LEMBRETE IMPORTANTE</span>
+                <h2>Ser curioso é o primeiro passo para aprender.</h2>
+                <p>
+                    Não tenha medo de perguntar, investigar e descobrir.
+                    Cada pergunta pode abrir a porta para um novo conhecimento.
+                </p>
+                <a href="#sobre" class="link-destaque">Conheça o Colorê →</a>
+            </div>
+        </section>
+
+        <section class="sobre secao" id="sobre">
+            <span class="etiqueta etiqueta-roxa">NOSSA IDEIA</span>
+            <h2>Conhecimento pode ser <span>divertido!</span></h2>
+            <p>
+                O Colorê nasceu para transformar informações em descobertas
+                leves, visuais e acessíveis. Aqui, aprender não precisa ser
+                complicado: basta começar com uma pergunta.
+            </p>
+
+            <div class="valores">
+                <div><span>🎨</span><strong>Criatividade</strong><small>Aprender de um jeito visual.</small></div>
+                <div><span>🧠</span><strong>Conhecimento</strong><small>Descobrir algo novo todos os dias.</small></div>
+                <div><span>🌍</span><strong>Descoberta</strong><small>Olhar o mundo de outras formas.</small></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#inicio" class="logo"><span class="logo-icone">✿</span> colorê<span class="ponto">.</span></a>
+        <p>Feito com curiosidade e um pouquinho de cor. 💜</p>
+        <span>© <span id="ano"></span> Colorê</span>
+    </footer>
+</body>
+</html>

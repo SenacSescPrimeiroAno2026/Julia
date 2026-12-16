@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+<div class="container-fluid p-5 bg-primary text-center">
+    <h1 class="cor">Perfil</h1>
+</div>
+
+<div class="questionario">
+
+    <h2> Questionário </h2>
+
+    <label for="quem"> QUEM SOU EU? </label>
+
+    <textarea id="quem" placeholder="Digite um pequeno texto se apresentando"></textarea>
+
+    <label>CARREIRA</label>
+
+    <div id="radio">
+
+        <div>
+            <input type="radio" id="cef" name="carreira" value="cef">
+            <label for="cef">Cursando Ensino Fundamental</label>
+        </div>
+
+        <div>
+            <input type="radio" id="efc" name="carreira" value="efc">
+            <label for="efc">Ensino Fundamental Concluído</label>
+        </div>
+
+        <div>
+            <input type="radio" id="cem" name="carreira" value="cem">
+            <label for="cem">Cursando Ensino Médio</label>
+        </div>
+
+        <div>
+            <input type="radio" id="emc" name="carreira" value="emc">
+            <label for="emc">Ensino Médio Concluído</label>
+        </div>
+
+    </div>
+
+    <button id="button" type="button">  Enviar dados para o perfil </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body> 
+</html>
